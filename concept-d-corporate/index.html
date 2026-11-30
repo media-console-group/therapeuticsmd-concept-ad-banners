@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>TherapeuticsMD, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  TherapeuticsMD, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/therapeuticsmd-ir-concept/
+  Styled from the company's own CORPORATE website (https://www.therapeuticsmd.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage on its white page:
+    1-3 slider strip + statement -> 4 teal band + stats.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Re-module a slide if the site has no such
+  module. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="TherapeuticsMD, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-home" data-index="0">
+      <!-- Module: homepage slider (INNOVATION strip) + the centred navy statement below it (verbatim from the homepage,
+           minus "highly differentiated"). Facts: Q3 2026 release ("pharmaceutical royalty company"); 2025 10-K (licensees). -->
+      <div class="strip"><img src="assets/slide-1.jpg" alt="Company homepage banner: INNOVATION, for women at pivotal life stages" width="300" height="100"></div>
+      <div class="home-copy">
+        <p class="statement">TherapeuticsMD is a royalty company. It licenses its women&rsquo;s health products in the United States and the rest of the world to its exclusive licensing partners.</p>
+        <div class="logos"><img src="assets/imvexxy.svg" alt="IMVEXXY" width="78" height="30"><img src="assets/bijuva.svg" alt="BIJUVA" width="59" height="30"><img src="assets/annovera.svg" alt="ANNOVERA" width="58" height="30"></div>
+        <p class="partners">Mayne Pharma &middot; Theramex &middot; Knight</p>
+      </div>
+    </section>
+
+    <!-- Slide 2 — Proof -->
+    <section class="slide m-home" data-index="1">
+      <!-- Module: slider (EMPOWERMENT strip) + statement heading + stats with the accent bars.
+           Facts: Q3 2026 release, Nov 13, 2026 (+60.6%, $365K Knight milestone, second Knight milestone; Q3 net income $491K vs $152K, 10-Q). -->
+      <div class="strip"><img src="assets/slide-2.jpg" alt="Company homepage banner: EMPOWERMENT, products that allow her to take control" width="300" height="100"></div>
+      <div class="home-copy">
+        <h2>Third quarter 2026</h2>
+        <div class="d-stats">
+          <div class="d-stat"><p class="d-value">+60.6%</p><p class="d-label">License revenue, to $1.26M, incl. a $365K Knight milestone</p></div>
+          <div class="d-stat"><p class="d-value">$491K</p><p class="d-label">Net income, vs. $152K in Q3 2025 (unaudited)</p></div>
+        </div>
+        <p class="note">Knight has since notified a second IMVEXXY sales milestone, for 2026 sales.</p>
+      </div>
+    </section>
+
+    <!-- Slide 3 — Royalty engine -->
+    <section class="slide m-home" data-index="2">
+      <!-- Module: slider (PROGRESS strip) + statement heading + the site's bullet list with arrow sub-bullets.
+           Facts: Mayne License Agreement terms, 2025 10-K / Q3 10-Q. -->
+      <div class="strip"><img src="assets/slide-3.jpg" alt="Company homepage banner: PROGRESS, unique products for reproductive health and menopause management" width="300" height="100"></div>
+      <div class="home-copy">
+        <h2>The U.S. royalty, Mayne Pharma</h2>
+        <ul class="d-list">
+          <li>8.0% on the first $80M of annual U.S. net sales; 7.5% above $80M.
+            <ul class="d-arrows">
+              <li>One-time milestones: $5M, $10M and $15M at $100M, $200M and $300M in annual sales</li>
+              <li>Royalty term: 20 years from Dec 2022, to 2042</li>
+            </ul>
+          </li>
+        </ul>
+        <hr class="d-rule">
+        <ul class="d-list">
+          <li>Outside the U.S.: Theramex (international) and Knight (Canada) license IMVEXXY<sup>&reg;</sup> and BIJUVA<sup>&reg;</sup>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Nine months -->
+    <section class="slide m-band4" data-index="3">
+      <!-- Module: the homepage's teal footer band as a stats band, then the centred statement on white.
+           Facts: Q3 2026 10-Q (9M license revenue $2,852K vs $2,129K; non-U.S. $1,548K vs $864K; net income $741K vs $50K). -->
+      <div class="band4">
+        <p class="band-kick">Nine months to Sep 30, 2026</p>
+        <p class="band-big">+34.0%</p>
+        <p class="band-sub">License revenue, to $2.85M</p>
+      </div>
+      <div class="home-copy">
+        <div class="d-stats">
+          <div class="d-stat"><p class="d-value">+79%</p><p class="d-label">Non-U.S. license revenue, to $1.55M (Theramex, Knight)</p></div>
+          <div class="d-stat"><p class="d-value">$741K</p><p class="d-label">Net income, nine months (unaudited)</p></div>
+        </div>
+        <p class="note">Royalties and milestones from Mayne Pharma, Theramex and Knight on IMVEXXY<sup>&reg;</sup>, BIJUVA<sup>&reg;</sup> and ANNOVERA<sup>&reg;</sup>.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <div class="hdr-row">
+      <img id="logo" src="assets/logo.svg" alt="TherapeuticsMD. For Her. For Life." width="126" height="31">
+      <span id="ticker">Nasdaq:&nbsp;TXMD</span>
+    </div>
+    <nav class="menu" aria-hidden="true"><span>About us</span><span>Products</span><span>Investors &amp; Media</span></nav>
+  </header>
+
+  <!-- Slider controls: round teal buttons (the homepage slider's arrows) -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Q3 2026"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: U.S. royalty"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Nine months"></button>
+    </div>
+
+    <!-- The site's teal menu button (#mobileMenuBtn .mobileBTNactual): square, uppercase -->
+    <a href="#" id="cta">
+      <span>Investors &amp; Media</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>Company-reported results; 2026 figures unaudited (Form 10-Q, Nov 13, 2026). Royalties depend on licensees&rsquo; sales. Forward-looking statements on royalties, milestones and patents. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
